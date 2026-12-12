@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Это моя первая HTML страница</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <h1>Лабораторная 2</h1>
+
+        <div class="header-bar">
+            <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="nav">Меню</button>
+            <nav class="nav" id="nav">
+                <a href="#about">Обо мне</a>
+                <a href="#faq">Вопросы</a>
+                <a href="#contact">Заявка</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <div class="content">
+
+        <div class="content-left">
+            <h2>Это моя первая HTML страница</h2>
+
+            <h2 id="about">Обо мне</h2>
+            <p>Здесь находится информация обо мне.</p>
+            <button type="button" class="btn" id="more-btn">Показать больше</button>
+            <p id="about-more" hidden>Я учусь в СГЭУ, играю в днд, а ещё скоро happy new year.</p>
+
+            <h2>Мои любимые фильмы</h2>
+            <ul class="styled-list">
+                <li>Проект Аве Мария</li>
+                <li>Гарри Поттер</li>
+                <li>Властелин колец</li>
+                <li>Иисус Христос Суперзвезда</li>
+            </ul>
+
+            <h2>Моя любимая музыка</h2>
+            <ul class="styled-list">
+                <li>Метал</li>
+                <li>Рок</li>
+                <li>Фолк-рок</li>
+            </ul>
+
+            <h2>Любимая цитата</h2>
+            <blockquote>
+                Я — часть той силы, что вечно хочет зла
+                и вечно совершает благо.
+            </blockquote>
+
+            <p>
+                <a class="button-link" href="https://kadikama.space/skubi-du/">
+                    Смотреть мультфильмы
+                </a>
+            </p>
+
+            <!-- задание 7: вопросы-аккордеон -->
+            <h2 id="faq">Частые вопросы</h2>
+            <div class="faq-list" id="faq-list">
+                <div class="faq-item">
+                    <button type="button" class="faq-question">Что это за страница?</button>
+                    <p class="faq-answer">Это учебная страница, которую я делаю на лабораторных работах.</p>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question">Что используется?</button>
+                    <p class="faq-answer">HTML для структуры, CSS для оформления, JavaScript для поведения.</p>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question">Почему здесь Скуби-Ду?</button>
+                    <p class="faq-answer">Это мой любимый мультфильм, поэтому он на странице.</p>
+                </div>
+            </div>
+
+            <!-- задание 8: модальное окно -->
+            <p><button type="button" class="btn" id="open-modal">О странице</button></p>
+        </div>
+
+        <div class="content-right">
+            <h2>Скуби-Ду</h2>
+            <img class="scooby-image"  
+            src="https://clipart-library.com/2023/28-282818_scooby-doo-clip-art-images-scooby-doo-and-scrappy.png" 
+            alt="Скуби-Ду">
+
+            <!-- задания 3-6: форма -->
+            <h2 id="contact">Заявка</h2>
+            <form id="contact-form" novalidate>
+                <label for="name">Имя</label>
+                <input id="name" name="name" type="text">
+                <p class="error" id="name-error"></p>
+
+                <label for="email">E-mail</label>
+                <input id="email" name="email" type="email">
+                <p class="error" id="email-error"></p>
+
+                <label for="phone">Телефон</label>
+                <input id="phone" name="phone" type="tel" placeholder="+7 900 123-45-67">
+                <p class="error" id="phone-error"></p>
+
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" rows="5" maxlength="500"></textarea>
+                <p class="hint"><span id="counter">0</span> / 500</p>
+                <p class="error" id="message-error"></p>
+
+                <label class="check">
+                    <input id="consent" name="consent" type="checkbox">
+                    Согласен на обработку персональных данных
+                </label>
+                <p class="error" id="consent-error"></p>
+
+                <button type="submit" class="btn">Отправить заявку</button>
+                <p class="success" id="form-success" hidden>Заявка отправлена. Спасибо!</p>
+            </form>
+        </div>
+
+    </div>
+    <footer class="footer">
+        <p>HTML и CSS</p> 
+    </footer>
+
+    <div class="modal" id="modal" hidden>
+        <div class="modal-window">
+            <h2>О странице</h2>
+            <p>Эта страница сделана в рамках лабораторных работ по веб-программированию.</p>
+            <button type="button" class="btn" id="close-modal">Понятно</button>
+        </div>
+    </div>
+
+    <!-- задание 9 -->
+    <button type="button" class="to-top" id="to-top" hidden>Наверх</button>
+
+</body>
+</html>
