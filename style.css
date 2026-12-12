@@ -1,0 +1,330 @@
+/* основные настройки страницы */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #071426;
+    color: #e2eaf6;
+}
+
+/* общий блок */
+
+.content {
+    display: flex;
+    margin: 30px;
+}
+
+/* левая карточка */
+
+.content-left {
+    width: 65%;
+    background: #122945;
+    color: #e2eaf6;
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #29486d;
+    border-radius: 10px;
+}
+
+/* правая карточка */
+
+.content-right {
+    width: 35%;
+    background: #17385e;
+    color: #e2eaf6;
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #29486d;
+    border-radius: 10px;
+}
+
+/* Заголовки */
+
+h1 {
+    color: #eaf4ff;
+}
+
+h2 {
+    color: #69aaff;
+}
+
+/* списки */
+
+.styled-list {
+    margin: 10px;
+    padding: 10px;
+}
+
+.styled-list li {
+    margin: 8px;
+}
+
+/* цитата */
+
+blockquote {
+    background: #09182b;
+    color: #d9eaff;
+    padding: 15px;
+    margin: 10px;
+    border-left: 4px solid #69aaff;
+}
+
+/* ссылка */
+
+.button-link {
+    background: #69aaff;
+    color: #071426;
+    padding: 10px;
+    border: 1px solid #3478c7;
+    border-radius: 8px;
+}
+
+/* изображение */
+
+.scooby-image {
+    width: 100%;
+    border: 2px solid #29486d;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+/* верхняя часть страницы */
+
+.header {
+    background: #122945;
+    color: #eaf4ff;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #69aaff;
+}
+
+.header h1 {
+    color: #69aaff;
+    margin: 10px;
+}
+
+.header p {
+    margin: 10px;
+}
+
+/* нижняя часть страницы */
+
+.footer {
+    background: #122945;
+    color: #e2eaf6;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 2px solid #69aaff;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+
+/* лаб 4  */
+
+/* общая кнопка */
+
+.btn {
+    background: #69aaff;
+    color: #071426;
+    padding: 10px 16px;
+    border: 1px solid #3478c7;
+    border-radius: 8px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* навигация и бургер */
+
+.header-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.nav {
+    display: flex;
+    gap: 16px;
+}
+
+.nav a {
+    color: #69aaff;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+.burger {
+    display: none;
+    background: transparent;
+    color: #e2eaf6;
+    border: 1px solid #29486d;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* форма */
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 4px;
+    padding: 8px;
+    background: #122945;
+    color: #e2eaf6;
+    border: 1px solid #29486d;
+    border-radius: 6px;
+    font: inherit;
+}
+
+form input.invalid,
+form textarea.invalid {
+    border-color: #ff8a80;
+}
+
+label.check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.error {
+    color: #ff8a80;
+    font-size: 15px;
+    min-height: 1.2em;
+    margin: 4px 0 0;
+}
+
+.hint {
+    text-align: right;
+    font-size: 14px;
+    margin: 4px 0 0;
+}
+
+.success {
+    color: #7ee2a0;
+}
+
+.success[hidden],
+.to-top[hidden] {
+    display: none;
+}
+
+/* фигня какая-то */
+
+.faq-item {
+    border-bottom: 1px solid #29486d;
+}
+
+.faq-question {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    color: #e2eaf6;
+    border: none;
+    padding: 12px 0;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-answer {
+    display: none;
+    margin: 0 0 12px;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+/* модальное окно */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 100;
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+.modal-window {
+    background: #122945;
+    color: #e2eaf6;
+    border: 1px solid #29486d;
+    border-radius: 10px;
+    padding: 24px;
+    max-width: 400px;
+    width: calc(100% - 40px);
+}
+
+/* кнопка наверх */
+
+.to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #69aaff;
+    color: #071426;
+    border: 1px solid #3478c7;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font: inherit;
+    cursor: pointer;
+    z-index: 50;
+}
+
+/* Мобильная версия: бургер-меню */
+
+@media (max-width: 720px) {
+    .burger {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .content {
+        flex-direction: column;
+        margin: 10px;
+    }
+
+    .content-left,
+    .content-right {
+        width: auto;
+    }
+}
